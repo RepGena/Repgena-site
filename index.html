@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REPGENA - Resmi Müzik Sitesi</title>
+    <meta name="description" content="REPGENA'nın resmi sitesinden şarkılarını dinle ve indir.">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        .header {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .profile-placeholder {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #ccc; /* Şimdilik gri bir yer tutucu */
+            margin: 0 auto 15px auto;
+            display: block;
+            line-height: 150px;
+            color: #666;
+            font-size: 0.9em;
+            overflow: hidden;
+        }
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .song-container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex; /* İçindeki öğeleri yanyana getirmek için */
+            align-items: center;
+            justify-content: space-between;
+        }
+        .song-info {
+            flex-grow: 1;
+            text-align: left;
+        }
+        .download-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-left: 10px;
+        }
+        .download-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="profile-placeholder">
+            Profil Fotoğrafı Alanı
+        </div>
+        <h1 id="user-name">REPGENA</h1>
+        <p>Müzik Arşivi ve İndirme Sayfası</p>
+    </div>
+
+    <div class="song-container">
+        <div class="song-info">
+            <h3>Şarkı 1 - Kalbin Ritmi</h3>
+            <audio controls>
+                <source src="sarki_1.mp3" type="audio/mpeg">
+                Tarayıcınız audio etiketini desteklemiyor.
+            </audio>
+        </div>
+        <a href="sarki_1.mp3" download class="download-btn">⬇️ İndir</a>
+    </div>
+
+    <div class="song-container">
+        <div class="song-info">
+            <h3>Şarkı 2 - Gece Yolcuları</h3>
+            <audio controls>
+                <source src="sarki_2.mp3" type="audio/mpeg">
+                Tarayıcınız audio etiketini desteklemiyor.
+            </audio>
+        </div>
+        <a href="sarki_2.mp3" download class="download-btn">⬇️ İndir</a>
+    </div>
+
+</body>
+</html><div class="song-container">
+    <div class="song-info">
+        <h3>Şarkı 3 - Yeni Parçamın Adı</h3> 
+        <audio controls>
+            <source src="yeni_sarkinin_adi.mp3" type="audio/mpeg"> 
+            Tarayıcınız audio etiketini desteklemiyor.
+        </audio>
+    </div>
+    <a href="yeni_sarkinin_adi.mp3" download class="download-btn">⬇️ İndir</a>
+</div>
+
